@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" font-family="Arial, sans-serif">
+ <title>VINA simulated conversation with a lamp</title>
+ <rect width="900" height="248" rx="20" fill="#102334"/>
+ <g fill="#83dfd6" font-weight="bold" font-size="16" letter-spacing="2"><text x="36" y="42">VINA</text><text x="864" y="42" text-anchor="end">OFFLINE SIMULATION</text></g>
+ <path d="M36 63H864 M620 83V218" stroke="#355263"/>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0;1" calcMode="discrete" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="18s" repeatCount="indefinite"/>
+  <text x="36" y="102" font-size="15" fill="#b4cbd9">YOU</text>
+  <text x="36" y="135" fill="white" font-size="26">It's a little dark in here.</text>
+  <text x="36" y="174" font-size="15" fill="#83dfd6">VINA</text>
+  <text x="36" y="207" fill="#83dfd6" font-size="25">Turn on the lights?</text>
+  <text x="742" y="110" text-anchor="middle" fill="#b4cbd9" font-size="15">BRIGHTNESS</text>
+  <text x="742" y="168" text-anchor="middle" fill="#83dfd6" font-size="48" font-weight="bold">OFF</text>
+  <rect x="660" y="192" width="164" height="9" rx="4" fill="#385366"/><rect x="660" y="192" width="0.0" height="9" rx="4" fill="#83dfd6"/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0;0" calcMode="discrete" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="18s" repeatCount="indefinite"/>
+  <text x="36" y="102" font-size="15" fill="#b4cbd9">YOU</text>
+  <text x="36" y="135" fill="white" font-size="26">Yeah, but keep them dim.</text>
+  <text x="36" y="174" font-size="15" fill="#83dfd6">VINA</text>
+  <text x="36" y="207" fill="#83dfd6" font-size="25">Brightness confirmed at 20%.</text>
+  <text x="742" y="110" text-anchor="middle" fill="#b4cbd9" font-size="15">BRIGHTNESS</text>
+  <text x="742" y="168" text-anchor="middle" fill="#83dfd6" font-size="48" font-weight="bold">20%</text>
+  <rect x="660" y="192" width="164" height="9" rx="4" fill="#385366"/><rect x="660" y="192" width="32.8" height="9" rx="4" fill="#83dfd6"/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0;0" calcMode="discrete" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="18s" repeatCount="indefinite"/>
+  <text x="36" y="102" font-size="15" fill="#b4cbd9">YOU</text>
+  <text x="36" y="135" fill="white" font-size="26">Make it a little brighter.</text>
+  <text x="36" y="174" font-size="15" fill="#83dfd6">VINA</text>
+  <text x="36" y="207" fill="#83dfd6" font-size="25">Brightness confirmed at 30%.</text>
+  <text x="742" y="110" text-anchor="middle" fill="#b4cbd9" font-size="15">BRIGHTNESS</text>
+  <text x="742" y="168" text-anchor="middle" fill="#83dfd6" font-size="48" font-weight="bold">30%</text>
+  <rect x="660" y="192" width="164" height="9" rx="4" fill="#385366"/><rect x="660" y="192" width="49.199999999999996" height="9" rx="4" fill="#83dfd6"/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0;0" calcMode="discrete" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="18s" repeatCount="indefinite"/>
+  <text x="36" y="102" font-size="15" fill="#b4cbd9">YOU</text>
+  <text x="36" y="135" fill="white" font-size="26">Set the lights to 65%</text>
+  <text x="36" y="174" font-size="15" fill="#ffba7a">VINA</text>
+  <text x="36" y="207" fill="#ffba7a" font-size="25">No response. Brightness unknown.</text>
+  <text x="742" y="110" text-anchor="middle" fill="#b4cbd9" font-size="15">BRIGHTNESS</text>
+  <text x="742" y="168" text-anchor="middle" fill="#ffba7a" font-size="48" font-weight="bold">?</text>
+  <rect x="660" y="192" width="164" height="9" rx="4" fill="#385366"/><rect x="660" y="192" width="0.0" height="9" rx="4" fill="#ffba7a"/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;0" calcMode="discrete" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="18s" repeatCount="indefinite"/>
+  <text x="36" y="102" font-size="15" fill="#b4cbd9">YOU</text>
+  <text x="36" y="135" fill="white" font-size="26">Set the lights to 35%</text>
+  <text x="36" y="174" font-size="15" fill="#83dfd6">VINA</text>
+  <text x="36" y="207" fill="#83dfd6" font-size="25">Brightness confirmed at 35%.</text>
+  <text x="742" y="110" text-anchor="middle" fill="#b4cbd9" font-size="15">BRIGHTNESS</text>
+  <text x="742" y="168" text-anchor="middle" fill="#83dfd6" font-size="48" font-weight="bold">35%</text>
+  <rect x="660" y="192" width="164" height="9" rx="4" fill="#385366"/><rect x="660" y="192" width="57.4" height="9" rx="4" fill="#83dfd6"/></g>
+</svg>
