@@ -1,8 +1,16 @@
 # VINA · Virtual Intelligence Neural Agent
 
+VINA is a personal voice assistant project. The idea is to let one shared core interpret a request, remember the conversation and route it to the right module.
+
+![VINA Core connects to the VINA Home prototype and two proposed modules, VINA Guardian and VINA Drive.](ecosystem.svg)
+
+**VINA Home** is the prototype explored below. **VINA Guardian** and **VINA Drive** are concepts for future work. Guardian would flag unusual events and send alerts. Drive would help interpret electric vehicle battery data such as cell voltages and temperatures.
+
+## VINA Home · Lighting demo
+
 **What should a voice assistant say when it sends a command but never hears back from the device?**
 
-VINA is my personal project combining voice control and home automation. This showcase follows one conversation from a vague request to a confirmed change in brightness, then introduces a device timeout.
+This simulation follows one conversation from a vague request to a confirmed change in brightness, then introduces a device timeout.
 
 ![Simulated conversation. A lamp turns on at 20%, increases to 30%, stops responding and reconnects at 35%.](replay.svg)
 
